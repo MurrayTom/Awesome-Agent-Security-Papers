@@ -231,6 +231,12 @@ Given a user task and one or more skills, the agent executes in an environment. 
 - (2026) [SkillHarm](https://arxiv.org/abs/2606.02540)
 - (2026) [SkillTrojan](https://arxiv.org/abs/2604.06811)
 
+#### Multi-agent communication privacy
+
+Benchmarks that measure whether personal or confidential information leaks through the messages agents exchange with each other and with tools, rather than only through final user-facing outputs.
+
+- (2026) [AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems](https://arxiv.org/abs/2602.11510)
+
 ### 2.3 Defense Methods
 
 #### Prompt injection and jailbreak guardrails
