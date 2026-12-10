@@ -427,11 +427,12 @@ Execution is not the end of the lifecycle. Agent actions may update long-term me
 
 ### Representative Work on Self-Evolving Agent Safety
 
-The Introduction highlights three studies that directly examine how safety can fail when agents update their own models, memories, tools, workflows, or accumulated experience:
+The Introduction highlights four studies that directly examine how safety can fail when agents update their own models, memories, tools, workflows, or accumulated experience:
 
 - (2026) [Safety in Self-Evolving LLM Agent Systems: Threats, Amplification, and Case Studies](https://arxiv.org/abs/2606.23075) — analyzes evolution-native attack surfaces, including persistent encoding, cross-generation amplification, and risk propagation through self-modifying agent systems.
 - (2025) [Your Agent May Misevolve: Emergent Risks in Self-Evolving LLM Agents](https://arxiv.org/abs/2509.26354) — introduces **misevolution** and studies emergent safety failures across four evolutionary pathways: model, memory, tool, and workflow.
 - (2026) [Large Language Model Agents Are Not Always Faithful Self-Evolvers](https://arxiv.org/abs/2601.22436) — studies **experience faithfulness**, showing that self-evolving agents may ignore or misinterpret the condensed experience intended to guide later behavior.
+- (2026) [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857) — shows learned procedures and memory notes act as **ambient authority** across authorization contexts: six generations of learning multiplied policy-denied releases 1.7–3.2× with no attacker, and binding learned artifacts to policy keys (role, purpose, consent) confines the drift.
 
 Together, these works show that self-evolution creates more than a larger static attack surface: it can make failures persistent, amplify them over time, and decouple capability improvement from reliable or safe behavior.
 
